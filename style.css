@@ -134,6 +134,18 @@ main {
     gap: 1em;
 }
 
+.section-container {
+    display: block;
+    flex: 1;
+    text-align: center;
+}
+
+.skills-section li span, 
+.education-section li p {
+    flex: 1;
+    text-align: center;
+}
+
 .description-container {
     display: flex;
     flex-direction: column;
