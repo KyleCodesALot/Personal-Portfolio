@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects designed and built by Prinze Kyle Santiago.">
+    <meta name="theme-color" content="#000000">
+    <title>Projects — KyleDoesCoding</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="script.js" defer></script>
+</head>
+
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+        <a class="brand" href="index.html">
+            <span class="brand-name">Kyle Does Coding<span class="cursor" aria-hidden="true">_</span></span>
+        </a>
+        <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="site-nav" aria-label="Primary">
+            <ul>
+                <li><a href="index.html#aboutme">About Me</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#educbg">Education</a></li>
+                <li><a href="index.html#certificates">Certificates</a></li>
+                <li><a class="nav-cta" href="projects.html" aria-current="page">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <div class="page-container">
+
+            <!-- ===== Intro ===== -->
+            <section class="main-container page-intro section-animate">
+                <div class="page-intro-text">
+                    <p class="eyebrow">Selected Work</p>
+                    <h1 class="page-title">Projects</h1>
+                    <p class="lead">
+                        A showcase of the websites I've designed and built. Every project here is hand-coded,
+                        and each one taught me something new about bringing websites to life.
+                    </p>
+                </div>
+                <a class="btn btn-ghost" href="index.html"><span class="arrow arrow--back" aria-hidden="true">←</span> Back to home</a>
+            </section>
+
+            <!-- ===== Featured project ===== -->
+            <article class="main-container project-card project-card--featured section-animate">
+                <a class="project-media" href="https://kylecodesalot.github.io/MentalStats/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="./images/projects/mental_stats_project.jpg" width="1862" height="1045" alt="" loading="lazy">
+                </a>
+                <div class="project-body">
+                    <div class="project-meta">
+                        <span>01</span>
+                        <span class="project-status">Featured</span>
+                    </div>
+                    <h2>MentalStats</h2>
+                    <p>
+                        An interactive dashboard on university student mental health. It turns 310 survey responses
+                        from July to November 2020 into charts on stress levels, consultations, and how stress differs
+                        by age, gender and course. Most charts can be filtered by month or re-sorted.
+                    </p>
+                    <ul class="tag-list" aria-label="Built with">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>D3.js</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="btn btn-primary" href="https://kylecodesalot.github.io/MentalStats/" target="_blank" rel="noopener">Live demo <span class="arrow arrow--diag" aria-hidden="true">↗</span></a>
+                        <a class="btn btn-ghost" href="https://github.com/KyleCodesALot/MentalStats" target="_blank" rel="noopener">Source code <span class="arrow arrow--diag" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ===== More projects =====
+                 To add a project, copy this block into the .project-grid below (above the "More on GitHub" card)
+                 and fill in the details. Bump the number in <span>03</span> for each new project.
+
+                 <article class="main-container project-card section-animate">
+                     <a class="project-media" href="LINK-TO-LIVE-SITE" tabindex="-1" aria-hidden="true">
+                         <img src="./images/projects/YOUR-SCREENSHOT.jpg" alt="" loading="lazy">
+                     </a>
+                     No screenshot yet? Use this instead of the <a class="project-media"> above:
+                     <div class="project-media project-media--placeholder" aria-hidden="true"><span>AB</span></div>
+
+                     <div class="project-body">
+                         <div class="project-meta"><span>03</span></div>
+                         <h3>Project Name</h3>
+                         <p>One or two sentences on what it does and what you learned.</p>
+                         <ul class="tag-list" aria-label="Built with">
+                             <li>PHP</li>
+                             <li>JavaScript</li>
+                         </ul>
+                         <div class="project-links">
+                             <a class="btn btn-primary" href="LINK-TO-LIVE-SITE" target="_blank" rel="noopener">Live demo <span class="arrow arrow--diag" aria-hidden="true">↗</span></a>
+                             <a class="btn btn-ghost" href="LINK-TO-REPO" target="_blank" rel="noopener">Source code <span class="arrow arrow--diag" aria-hidden="true">↗</span></a>
+                         </div>
+                     </div>
+                 </article>
+            -->
+            <div class="project-grid">
+                <article class="main-container project-card section-animate">
+                    <a class="project-media" href="index.html" tabindex="-1" aria-hidden="true">
+                        <img src="./images/projects/portfolio.jpg" width="1440" height="900" alt="" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                        <div class="project-meta"><span>02</span></div>
+                        <h3>Personal Portfolio</h3>
+                        <p>
+                            The website you're looking at. A responsive bento-grid portfolio with a clean black-and-white theme,
+                            built from scratch with semantic HTML, modern CSS and vanilla JavaScript. No frameworks.
+                        </p>
+                        <ul class="tag-list" aria-label="Built with">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="index.html">View site <span class="arrow" aria-hidden="true">→</span></a>
+                            <a class="btn btn-ghost" href="https://github.com/KyleCodesALot/Personal-Portfolio" target="_blank" rel="noopener">Source code <span class="arrow arrow--diag" aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <a class="main-container project-card project-card--more section-animate" href="https://github.com/KyleCodesALot" target="_blank" rel="noopener">
+                    <span class="more-icon" aria-hidden="true">↗</span>
+                    <div>
+                        <h3>More on GitHub</h3>
+                        <p>New projects are added here as they ship. Browse the rest of my repositories on GitHub.</p>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-sub-container">
+                <h3>Contact Me</h3>
+                <ul>
+                    <li>
+                        <img src="./images/contact/phone.svg" alt="Phone">
+                        <span><a href="tel:+639922871702">09922871702</a> / <a href="tel:+639628467350">09628467350</a></span>
+                    </li>
+                    <li>
+                        <img src="./images/contact/email.svg" alt="Email">
+                        <a href="mailto:Santiagoprinzekyle@gmail.com">Santiagoprinzekyle@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-sub-container">
+                <h3>Follow My Socials</h3>
+                <nav aria-label="Social">
+                    <ul>
+                        <li><a href="https://www.facebook.com/prinzekyle.santiago/" target="_blank" rel="noopener">Facebook ↗</a></li>
+                        <li><a href="https://github.com/KyleCodesALot" target="_blank" rel="noopener">GitHub ↗</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-sub-container">
+                <h3>Authored by</h3>
+                <p>Prinze Kyle Santiago</p>
+                <p>© Copyright 2026</p>
+            </div>
+        </div>
+        <div class="footer-wordmark" aria-hidden="true">Kyle Does Coding</div>
+        <div class="footer-bottom">
+            <span>Designed &amp; built by Prinze Kyle Santiago</span>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -88,14 +88,3 @@ document.querySelectorAll('a[href^="#"]:not(.skip-link)').forEach(anchor => {
         });
     });
 });
-
-// ===== Card spotlight that follows the cursor =====
-if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    document.querySelectorAll(".main-container").forEach(card => {
-        card.addEventListener("pointermove", (e) => {
-            const rect = card.getBoundingClientRect();
-            card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-            card.style.setProperty("--my", `${e.clientY - rect.top}px`);
-        });
-    });
-}
