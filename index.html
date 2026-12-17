@@ -11,23 +11,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
-<body>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <header>
-        <h1>Kyle Does Coding</h1>
-        <div class="hamburger" onclick="toggleMenu()">☰</div>
-        <nav class="nav-links">
+        <a class="brand" href="#top">
+            <h1>Kyle Does Coding<span class="cursor" aria-hidden="true">_</span></h1>
+        </a>
+        <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="site-nav" aria-label="Primary">
             <ul>
                 <li><a href="#aboutme">About Me</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#educbg">Education</a></li>
-                <li><a href="#mywork">My Work</a></li>
+                <li><a href="#certificates">Certificates</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main" tabindex="-1">
         <div class="grid-container">
             <section class="main-container bio-section" style="grid-area: box-1">
                 <img src="./images/Santiago BSIT-3A Profile Pic.jpg">
@@ -117,7 +124,7 @@
                     <li></li>
                 </ul>
             </section>
-            <section class="main-container projects-section" style="grid-area: box-5" id="mywork">
+            <section class="main-container projects-section" style="grid-area: box-5" id="certificates">
                 <h2>Certificates</h2>
                 <ul>
                     <li>
@@ -178,5 +185,4 @@
         </div>
     </footer>
 </body>
-<script src="script.js"></script>
 </html>
