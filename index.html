@@ -36,120 +36,172 @@
 
     <main id="main" tabindex="-1">
         <div class="grid-container">
-            <section class="main-container bio-section" style="grid-area: box-1">
-                <img src="./images/Santiago BSIT-3A Profile Pic.jpg">
-                <div class="bio">
-                    <h3>Name</h3>
-                    <p>Prinze Kyle Santiago</p> 
 
-                    <h3>Age</h3>
-                    <p>21 years old</p>  
-
-                    <h3>Current Residence</h3>
-                    <p>Dasmariñas, Cavite</p>
-
-                    <h3>Email</h3>
-                    <p>Santiagoprinzekyle@gmail.com</p>
-
-                    <h3>Mobile No.</h3>
-                    <p>09922871702/09628467350</p>
+            <!-- ===== Bio ===== -->
+            <section class="main-container bio-section" aria-label="Profile">
+                <div class="avatar">
+                    <img src="./images/profile-photo.jpg" width="560" height="560" alt="Portrait of Prinze Kyle Santiago">
                 </div>
-            </section>   
-            <section class="main-container about-me-section" style="grid-area: box-2" id="aboutme">
+                <dl class="bio">
+                    <div>
+                        <dt>Name</dt>
+                        <dd>Prinze Kyle Santiago</dd>
+                    </div>
+                    <div>
+                        <dt>Age</dt>
+                        <dd>21 years old</dd>
+                    </div>
+                    <div>
+                        <dt>Current Residence</dt>
+                        <dd>Dasmariñas, Cavite</dd>
+                    </div>
+                    <div>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:Santiagoprinzekyle@gmail.com">Santiagoprinzekyle<wbr>@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>Mobile No.</dt>
+                        <dd class="phone-list">
+                            <a href="tel:+639922871702">09922871702</a>
+                            <a href="tel:+639628467350">09628467350</a>
+                        </dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- ===== About Me ===== -->
+            <section class="main-container about-me-section" id="aboutme">
                 <div class="description-container">
+                    <p class="eyebrow">About Me</p>
                     <h2>Hello!</h2>
-                    <p>I'm Prinze Kyle Santiago, a soon to be BSIT Graduate from Technological University of the Philippines.
+                    <p class="lead">
+                        I'm <strong>Prinze Kyle Santiago</strong>, a soon-to-be BSIT graduate from the Technological University of the Philippines.
                         I am a web developer that can program websites and bring them to life!
                     </p>
+                    <div class="cta-row">
+                        <a class="btn btn-ghost" href="mailto:Santiagoprinzekyle@gmail.com">Get in touch</a>
+                    </div>
                 </div>
                 <div class="list">
-                    <h2>Front-End Skills</h2>
-                    <ul>
-                        <li>
-                            <img height="50vh" width="50vw" src="./images/html-icon.svg" alt="HTML">
-                            <span>HTML</span>
-                        </li>
-
-                        <li>
-                            <img height="50vh" width="50vw" src="./images/css-icon.svg" alt="CSS">
-                            <span>CSS</span>
-                        </li>
-                    </ul>
-                    <h2>Back-End Skills</h2>
-                    <ul>
-                        <li>
-                            <img height="50vh" width="50vw" src="./images/jslogo.png" alt="JS">
-                            <span>JavaScript</span>
-                        </li>
-
-                        <li>
-                            <img height="50vh" width="90vw" src="./images/php.png" alt="PHP">
-                            <span>PHP</span>
-                        </li>
-                    </ul>
+                    <div class="skill-group">
+                        <h3>Front-End Skills</h3>
+                        <ul>
+                            <li class="skill-chip">
+                                <img src="./images/html-icon.svg" alt="" width="42" height="42">
+                                <span>HTML</span>
+                            </li>
+                            <li class="skill-chip">
+                                <img src="./images/css-icon.svg" alt="" width="42" height="42">
+                                <span>CSS</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Back-End Skills</h3>
+                        <ul>
+                            <li class="skill-chip">
+                                <img src="./images/jslogo.png" alt="" width="42" height="42">
+                                <span>JavaScript</span>
+                            </li>
+                            <li class="skill-chip">
+                                <img src="./images/php.png" alt="" width="42" height="42">
+                                <span>PHP</span>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </section>
-            <section class="main-container skills-section" style="grid-area: box-3" id="skills">
-                <h2>Skills</h2>
-                <ul>
+
+            <!-- ===== Skills ===== -->
+            <section class="main-container skills-section" id="skills">
+                <div class="card-head">
+                    <h2>Skills</h2>
+                    <span class="count" aria-hidden="true">02</span>
+                </div>
+                <ul class="item-list">
                     <li>
-                        <img height="60vh" width="60vw" src="./images/world.svg" alt="Language">
-                        <span>Speaks Filipino & English Fluently</span>
+                        <span class="item-icon"><img src="./images/world.svg" alt="" width="30" height="30"></span>
+                        <span class="item-text">
+                            <span class="item-title">Speaks Filipino &amp; English Fluently</span>
+                        </span>
                     </li>
                     <li>
-                        <img height="60vh" width="60vw" src="./images/team.svg" alt="Language">
-                        <span>Team Player</span>
+                        <span class="item-icon"><img src="./images/team.svg" alt="" width="30" height="30"></span>
+                        <span class="item-text">
+                            <span class="item-title">Team Player</span>
+                        </span>
                     </li>
-                    <li></li>
                 </ul>
             </section>
-            <section class="main-container education-section" style="grid-area: box-4" id="educbg">
-                <h2>Education</h2>
-                <ul>
+
+            <!-- ===== Education ===== -->
+            <section class="main-container education-section" id="educbg">
+                <div class="card-head">
+                    <h2>Education</h2>
+                    <span class="count" aria-hidden="true">02</span>
+                </div>
+                <ul class="item-list timeline">
                     <li>
-                        <img height="60vh" width="60vw" src="./images/Paco.png" alt="PacoLogo">
-                        <div class="section-container">
-                            <p>Paco Catholic School, Senior High School</p>
-                            <p>STEM Program</p>
-                            <p>(2021 - 2023)</p>
-                        </div>  
+                        <span class="item-icon item-icon--logo"><img src="./images/Paco.png" alt="Paco Catholic School logo" width="42" height="42"></span>
+                        <span class="item-text">
+                            <span class="item-title">Paco Catholic School, Senior High School</span>
+                            <span class="item-sub">STEM Program</span>
+                            <span class="tag">2021 – 2023</span>
+                        </span>
                     </li>
                     <li>
-                        <img height="60vh" width="60vw" src="./images/TUP.png" alt="TUPLogo">
-                        <div class="section-container">
-                            <p>Technological University of the Philippines, BSIT-College</p>
-                            <p>(2023 - 2027)</p>
-                        </div>
+                        <span class="item-icon item-icon--logo"><img src="./images/TUP.png" alt="Technological University of the Philippines logo" width="42" height="42"></span>
+                        <span class="item-text">
+                            <span class="item-title">Technological University of the Philippines</span>
+                            <span class="item-sub">BSIT · College</span>
+                            <span class="tag">2023 – 2027</span>
+                        </span>
                     </li>
-                    <li></li>
                 </ul>
             </section>
-            <section class="main-container projects-section" style="grid-area: box-5" id="certificates">
-                <h2>Certificates</h2>
-                <ul>
+
+            <!-- ===== Certificates ===== -->
+            <section class="main-container certificates-section" id="certificates">
+                <div class="card-head">
+                    <h2>Certificates</h2>
+                    <span class="count" aria-hidden="true">04</span>
+                </div>
+                <ul class="item-list">
                     <li>
-                        <img height="60vh" width="60vw" src="./images/LFW111.png" alt="PacoLogo">
-                        <div class="section-container">
-                            <p>The Linux Foundation</p>
-                            <p>Introduction to Node.js (LFW111)</p>
-                        </div>
+                        <span class="item-icon item-icon--logo"><img src="./images/LFW111.png" alt="LFW111 badge" width="42" height="42"></span>
+                        <span class="item-text">
+                            <span class="item-sub">The Linux Foundation</span>
+                            <span class="item-title">Introduction to Node.js</span>
+                            <span class="tag">LFW111</span>
+                        </span>
                     </li>
                     <li>
-                        <img height="60vh" width="60vw" src="./images/LFW111.png" alt="PacoLogo">
-                        <div class="section-container">
-                            <p>The Linux Foundation</p>
-                            <p>Introduction to JavaScript Security (LFS184)</p>
-                        </div>
+                        <span class="item-icon item-icon--logo"><img src="./images/LFS184.png" alt="LFS184 badge" width="42" height="42"></span>
+                        <span class="item-text">
+                            <span class="item-sub">The Linux Foundation</span>
+                            <span class="item-title">Introduction to JavaScript Security</span>
+                            <span class="tag">LFS184</span>
+                        </span>
                     </li>
                     <li>
-                        <img height="60vh" width="60vw" src="./images/LFC108.png" alt="PacoLogo">
-                        <div class="section-container">
-                            <p>The Linux Foundation</p>
-                            <p>Cybersecurity Essentials (LFC108)</p>
-                        </div>
+                        <span class="item-icon item-icon--logo"><img src="./images/LFC108.png" alt="LFC108 badge" width="42" height="42"></span>
+                        <span class="item-text">
+                            <span class="item-sub">The Linux Foundation</span>
+                            <span class="item-title">Cybersecurity Essentials</span>
+                            <span class="tag">LFC108</span>
+                        </span>
                     </li>
-                </ul>   
+                    <li>
+                        <span class="item-icon item-icon--logo"><img src="./images/freecodecamp.png" alt="freeCodeCamp logo" width="42" height="42"></span>
+                        <span class="item-text">
+                            <span class="item-sub">freeCodeCamp</span>
+                            <span class="item-title">JavaScript</span>
+                            <span class="tag">Certification</span>
+                        </span>
+                    </li>
+                </ul>
             </section>
+
         </div>
     </main>
 
